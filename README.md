@@ -1,5 +1,7 @@
 # ClearQueue — Request approval workspace
 
+[Live application](https://clear-queue-alpha.vercel.app/) · [Watch the hosted walkthrough](https://clear-queue-alpha.vercel.app/clearqueue-demo.webm)
+
 ClearQueue is a full-stack approval application based on the assignment PRD. The supplied [Relay reference](https://github.com/Chandanbh07/Relay) informed the initial workflow and API architecture. This version has a new interface, request metadata, editable drafts, deadline tracking, an interactive workflow board, reporting, and CSV export.
 
 ## Run locally

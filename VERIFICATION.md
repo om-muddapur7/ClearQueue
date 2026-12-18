@@ -18,3 +18,10 @@ The independent checks use in-memory storage and the application's local notes p
 - Desktop Chrome walkthrough passed: role login, overview, category/priority/deadline, draft editing, submission, workflow board, reviewer approval with a decision note, insights, search, filters and CSV download.
 - Mobile viewport at 390 by 844 CSS pixels displayed the dashboard without horizontal document overflow.
 - The working recording is in public/clearqueue-demo.webm.
+
+## Vercel deployment verification
+
+- Production domain: https://clear-queue-alpha.vercel.app/
+- Hosted API verification succeeded for creator login, creation, submission, reviewer login, approval, and creator retrieval of the approved state.
+- The hosted walkthrough returned HTTP 200 and matched the source video byte-for-byte by SHA-256. GitHub also serves the public video.
+- Hosted demo mode uses in-memory storage, so idle serverless instances or redeployments can reset sample requests.

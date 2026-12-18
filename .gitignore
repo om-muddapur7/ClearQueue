@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+*.sqlite*
+
+*.mp4
+*.zip
+Claim-Vercel.html
+!public/walkthrough.mp4
